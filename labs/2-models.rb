@@ -27,7 +27,7 @@ Salesperson.destroy_all
 # Salespeople: 2
 
 # 4. modify/update column data for a row in the salespeople table.
-
+new
 # CHALLENGE:
 # 5. write code to display each salesperson's full name
 
